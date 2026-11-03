@@ -49,6 +49,7 @@ skyline:
 * Catherine Dubois, ENSIIE, France
 * Guillaume Dupont, ENSEEIHT, France
 * Flavio Ferrarotti, Software Competence Centre Hagenberg, Austria
+* Marc Frappier, Université de Sherbrooke, Canada
 * Stefan Hallerstede, Aarhus University, Denmark
 * Akram Idani, Univ. Grenoble Alpes, VERIMAG lab, France
 * Fuyuki Ishikawa, National Institute of Informatics, Tokyo, Japan
@@ -57,6 +58,7 @@ skyline:
 * Thierry Lecomte, CLEARSY, France
 * Michael Leuschel, Heinrich Heine University Düsseldorf, Germany
 * Nuno Macedo, INESC TEC & Universidade do Minho, Portugal
+* Frederic Mallet, Université Côte d’Azur, France
 * Atif Mashkoor, Johannes Kepler University, Austria
 * Dominique Mery, Université de Lorraine, LORIA, France
 * Stephan Merz, Inria, France
