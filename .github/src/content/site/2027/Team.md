@@ -51,6 +51,7 @@ skyline:
 * Flavio Ferrarotti, Software Competence Centre Hagenberg, Austria
 * Marc Frappier, Université de Sherbrooke, Canada
 * Stefan Hallerstede, Aarhus University, Denmark
+* Thai Son Hoang, University of Southampton, UK
 * Akram Idani, Univ. Grenoble Alpes, VERIMAG lab, France
 * Fuyuki Ishikawa, National Institute of Informatics, Tokyo, Japan
 * Eunsuk Kang, Carnegie Mellon University, USA
