@@ -17,4 +17,10 @@ skyline:
   url: "https://en.wikipedia.org/wiki/Braga"
 ---
 
+### Confirmed keynotes
+
+* [Shahar Maoz](https://www.cs.tau.ac.il/~maozs/), Tel Aviv University, Israel.
+* [Pamela Zave](https://www.pamelazave.com), Princeton University, USA.
+
+
 More information coming soon...

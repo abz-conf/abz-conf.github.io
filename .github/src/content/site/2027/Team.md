@@ -55,7 +55,7 @@ skyline:
 * Akram Idani, Univ. Grenoble Alpes, VERIMAG lab, France
 * Fuyuki Ishikawa, National Institute of Informatics, Tokyo, Japan
 * Eunsuk Kang, Carnegie Mellon University, USA
-* Igor Konnov, Independent Researcher, Austria
+* Igor Konnov, Zeroth Research, UK
 * Thierry Lecomte, CLEARSY, France
 * Michael Leuschel, Heinrich Heine University Düsseldorf, Germany
 * Nuno Macedo, INESC TEC & Universidade do Minho, Portugal
